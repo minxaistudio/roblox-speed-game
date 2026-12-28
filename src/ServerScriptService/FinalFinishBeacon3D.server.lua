@@ -1,0 +1,12 @@
+local Workspace = game:GetService("Workspace")
+local beacon = Instance.new("Part", Workspace)
+beacon.Name = "SpawnBeacon"
+beacon.Shape = Enum.PartType.Cylinder
+beacon.Size = Vector3.new(120, 1.5, 1.5)
+beacon.Orientation = Vector3.new(0, 0, 90)
+beacon.Position = Vector3.new(0, 62, 0)
+beacon.Anchored = true
+beacon.CanCollide = false
+beacon.Material = Enum.Material.Neon
+beacon.Color = Color3.fromRGB(0, 210, 255)
+beacon.Transparency = 0.7
